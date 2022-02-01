@@ -4,4 +4,4 @@ Debes tener descargado xammp, lo primero que tienes que hacer es iniciar en xamm
 Una vez iniciado el xaamp, tenemos que poner en nuestro navegador /localhost/agenda/inicio.html y ahí ya podremos usar la aplicación.
 Si quieremos ver la bbdd tenemos que ir a localhost/phpmyadmin.
 
-[para que sirve](/wiki/para-que-sirve)
+[Para que sirve](https://github.com/mariavaleroo/mariagarciavalero/wiki/para-que-sirve)
